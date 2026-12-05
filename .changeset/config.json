@@ -18,6 +18,7 @@
 			"mocktomata"
 		]
 	],
+	"format": false,
 	"ignore": [],
 	"linked": [],
 	"title": "chore: version packages",
